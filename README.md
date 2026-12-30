@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aguynameddj&label=Profile%20views&color=5c3a21&style=flat" alt="AGuyNamedDJ profile views" />
+  <img src="https://komarev.com/ghpvc/?username=dalronrobertson&label=Profile%20views&color=5c3a21&style=flat" alt="dalronrobertson profile views" />
 </p>
 
 ---
@@ -46,7 +46,7 @@ A computational research workflow designed to collect evidence, support analysis
 
 The internal systems layer supporting research coordination, knowledge access, and the continued development of NaS scientific infrastructure.
 
-### [Personal Website](https://github.com/AGuyNamedDJ/Personal-Website)
+### [Personal Website](https://github.com/dalronrobertson/Personal-Website)
 
 The source for [dalronjrobertson.com](https://dalronjrobertson.com), featuring research, professional milestones, writing, and selected projects.
 
